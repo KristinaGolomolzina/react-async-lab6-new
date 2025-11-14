@@ -6,7 +6,8 @@ function Menu({ isMenuOpen, setIsMenuOpen }) { // Убираем currentPage, se
     const labs = [
         { id: 'lab1', title: 'Лаб 1: Hello World', path: '/lab1' },
         { id: 'lab2', title: 'Лаб 2: Основы React. Работа с объектами JS', path: '/lab2' },
-        { id: 'lab4', title: 'Лаб 4: Хуки React. Работа с Redux. Работа с роутингом. Формы', path: '/lab4' }
+        { id: 'lab4', title: 'Лаб 4: Хуки React. Работа с Redux. Работа с роутингом.', path: '/lab4' },
+        { id: 'lab5', title: 'Лаб 5: Хуки React. Работа с Redux. Формы', path: '/lab5' }
     ];
 
     const openMenu = () => {
@@ -23,7 +24,7 @@ function Menu({ isMenuOpen, setIsMenuOpen }) { // Убираем currentPage, se
     return (
         <div>
             <Button onClick={openMenu}>
-                открыть
+                открыть меню
             </Button>
 
             <div className={sidebarClass}>
